@@ -136,18 +136,14 @@ h1{font-size:clamp(2.9rem,8vw,6.2rem);margin-top:14px;font-weight:700;
 .stats dd{margin:0;font-family:var(--disp);font-size:clamp(24px,2.5vw,32px);font-weight:700;line-height:1.1;color:var(--red);
   text-shadow:0 0 22px rgba(229,65,42,.5)}
 
-.hero-shot{margin:0;position:relative;max-width:390px;width:100%;justify-self:center;isolation:isolate}
-.hero-shot::before{content:"";position:absolute;inset:-13% -11%;border-radius:50%;z-index:-1;filter:blur(42px);opacity:.5;
+.hero-shot{margin:0;position:relative;max-width:430px;width:100%;justify-self:center;isolation:isolate}
+.hero-shot::before{content:"";position:absolute;inset:-2% -13% 8%;border-radius:50%;z-index:-1;filter:blur(46px);opacity:.55;
   background:conic-gradient(from 0deg,var(--k5),var(--k7),var(--red),var(--k3),var(--k5));animation:spin 20s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
-.shot-frame{position:relative;overflow:hidden;border-radius:24px;border:1px solid rgba(228,239,236,.28);
-  background:linear-gradient(135deg,var(--k1),var(--k2));
-  box-shadow:0 30px 70px rgba(0,0,0,.6),0 0 0 6px rgba(2,30,34,.55)}
-.shot-frame img{width:100%;height:auto;filter:contrast(1.05) saturate(1.03)}
-.shot-frame::after{content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;
-  background:linear-gradient(115deg,transparent 35%,rgba(228,239,236,.13) 48%,transparent 60%);
-  background-size:260% 100%;animation:sheen 6.5s ease-in-out infinite}
-@keyframes sheen{0%{background-position:130% 0}60%,100%{background-position:-60% 0}}
+.shot-img{width:100%;height:auto;display:block;
+  filter:contrast(1.04) saturate(1.03) drop-shadow(0 26px 34px rgba(0,0,0,.55));
+  -webkit-mask-image:linear-gradient(to bottom,#000 0,#000 88%,rgba(0,0,0,0) 100%);
+  mask-image:linear-gradient(to bottom,#000 0,#000 88%,rgba(0,0,0,0) 100%)}
 .hero-shot figcaption{display:flex;justify-content:space-between;margin-top:12px;font-family:var(--mono);font-size:10.5px;
   letter-spacing:.14em;color:var(--k7);direction:ltr}
 .hero-shot figcaption span:first-child::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;
@@ -296,7 +292,7 @@ h1{font-size:clamp(2.9rem,8vw,6.2rem);margin-top:14px;font-weight:700;
 @media (max-width:1024px){
   .grid{grid-template-columns:repeat(3,1fr)}
   .hero-in{grid-template-columns:1fr;gap:34px}
-  .hero-shot{max-width:282px;margin-inline:auto;order:-1}
+  .hero-shot{max-width:330px;margin-inline:auto;order:-1}
   h1{font-size:clamp(2.6rem,9vw,4.6rem)}
   .about{grid-template-columns:1fr}
   .contact-in{grid-template-columns:1fr}
@@ -380,9 +376,7 @@ h1{font-size:clamp(2.9rem,8vw,6.2rem);margin-top:14px;font-weight:700;
         </dl>
       </div>
       <figure class="hero-shot">
-        <div class="shot-frame">
-          <img src="portrait.webp" alt="محمود الصياد" width="720" height="1030" fetchpriority="high">
-        </div>
+        <img class="shot-img" src="portrait-cut.webp" alt="محمود الصياد" width="725" height="1070" fetchpriority="high">
         <figcaption><span>FRAME 01</span><span>CAIRO · 24 FPS</span></figcaption>
       </figure>
     </div>
