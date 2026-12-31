@@ -398,11 +398,12 @@ h1{font-size:clamp(2.9rem,8vw,6.2rem);margin-top:14px;font-weight:700;
       <header class="sec-head">
         <span class="sec-n">01</span>
         <h2 data-en="Selected work">أعمال مختارة</h2>
-        <p class="sec-sub" data-en="43 real pieces: medical explainers, legal, podcast, kids, religious and brand work.">43 فيديو من شغل حقيقي: شرح طبي، قانون، بودكاست، أطفال، ديني، وبراندات.</p>
+        <p class="sec-sub" data-en="44 real pieces: medical explainers, legal, podcast, kids, religious and brand work.">44 فيديو من شغل حقيقي: شرح طبي، قانون، بودكاست، أطفال، ديني، وبراندات.</p>
       </header>
       <div class="chips" id="chips" role="group" aria-label="فلترة الأعمال">
         <button class="chip is-on" type="button" data-filter="all" data-en="All"><span>الكل</span></button>
         <button class="chip" type="button" data-filter="doctors" data-en="Doctors"><span>أطباء</span></button>
+        <button class="chip" type="button" data-filter="ai" data-en="Ai"><span>Ai</span></button>
         <button class="chip" type="button" data-filter="law" data-en="Legal"><span>قانون</span></button>
         <button class="chip" type="button" data-filter="podcast" data-en="Podcast"><span>بودكاست</span></button>
         <button class="chip" type="button" data-filter="kids" data-en="Kids & family"><span>أطفال وأسرة</span></button>
@@ -566,16 +567,30 @@ h1{font-size:clamp(2.9rem,8vw,6.2rem);margin-top:14px;font-weight:700;
           <span class="c-sub">Level Up</span>
         </span>
       </button>
-      <button class="card" type="button" data-id="brand_kids" data-cat="brands"
+      <button class="card" type="button" data-id="umrah" data-cat="ai"
+              data-video="https://mahmoud-elsayad-portfolio.pages.dev/media/umrah.mp4" data-title="باكدج عمرة ١٥ يوم" data-sub="كايرو ترافيل سيرفس"
+              data-catlabel="Ai" data-dur="0:47">
+        <span class="frame">
+          <img src="https://mahmoud-elsayad-portfolio.pages.dev/media/posters/umrah.webp" alt="باكدج عمرة ١٥ يوم" loading="lazy" decoding="async" width="540" height="960">
+          <span class="dur">0:47</span>
+          <span class="play" aria-hidden="true"></span>
+        </span>
+        <span class="cap">
+          <span class="c-cat">Ai</span>
+          <span class="c-title">باكدج عمرة ١٥ يوم</span>
+          <span class="c-sub">كايرو ترافيل سيرفس</span>
+        </span>
+      </button>
+      <button class="card" type="button" data-id="brand_kids" data-cat="ai"
               data-video="https://mahmoud-elsayad-portfolio.pages.dev/media/brand_kids.mp4" data-title="حملة عائلية" data-sub="كشتناها"
-              data-catlabel="براندات" data-dur="0:32">
+              data-catlabel="Ai" data-dur="0:32">
         <span class="frame">
           <img src="https://mahmoud-elsayad-portfolio.pages.dev/media/posters/brand_kids.webp" alt="حملة عائلية" loading="lazy" decoding="async" width="540" height="960">
           <span class="dur">0:32</span>
           <span class="play" aria-hidden="true"></span>
         </span>
         <span class="cap">
-          <span class="c-cat">براندات</span>
+          <span class="c-cat">Ai</span>
           <span class="c-title">حملة عائلية</span>
           <span class="c-sub">كشتناها</span>
         </span>
@@ -622,16 +637,16 @@ h1{font-size:clamp(2.9rem,8vw,6.2rem);margin-top:14px;font-weight:700;
           <span class="c-sub">فتوش الخالدية</span>
         </span>
       </button>
-      <button class="card" type="button" data-id="fayez" data-cat="brands"
+      <button class="card" type="button" data-id="fayez" data-cat="ai"
               data-video="https://mahmoud-elsayad-portfolio.pages.dev/media/fayez.mp4" data-title="فايز القابضة — فيلم تعريفي" data-sub="فايز القابضة"
-              data-catlabel="براندات" data-dur="0:19">
+              data-catlabel="Ai" data-dur="0:19">
         <span class="frame">
           <img src="https://mahmoud-elsayad-portfolio.pages.dev/media/posters/fayez_p1.webp" alt="فايز القابضة — فيلم تعريفي" loading="lazy" decoding="async" width="540" height="960">
           <span class="dur">0:19</span>
           <span class="play" aria-hidden="true"></span>
         </span>
         <span class="cap">
-          <span class="c-cat">براندات</span>
+          <span class="c-cat">Ai</span>
           <span class="c-title">فايز القابضة — فيلم تعريفي</span>
           <span class="c-sub">فايز القابضة</span>
         </span>
@@ -1133,7 +1148,7 @@ h1{font-size:clamp(2.9rem,8vw,6.2rem);margin-top:14px;font-weight:700;
 
   var CAT_EN = {
     doctors: 'Doctors', law: 'Legal', podcast: 'Podcast', kids: 'Kids & family',
-    religion: 'Religious', brands: 'Brands', tamayoz: 'Tamayoz', books: 'Books', all: 'All'
+    religion: 'Religious', brands: 'Brands', tamayoz: 'Tamayoz', books: 'Books', ai: 'Ai', all: 'All'
   };
 
   /* ---------- language toggle ---------- */
